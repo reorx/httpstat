@@ -357,6 +357,9 @@ def main():
     ))
 
     # get url
+    if not args:
+        print_help()
+        _exit(None, 1)
     url = args[0]
     if url in ['-h', '--help']:
         print_help()
